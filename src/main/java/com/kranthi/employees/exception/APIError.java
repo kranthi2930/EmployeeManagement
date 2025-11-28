@@ -1,0 +1,17 @@
+package com.kranthi.employees.exception;
+
+import lombok.*;
+
+import java.time.LocalDateTime;
+
+
+@Getter @Setter @AllArgsConstructor @NoArgsConstructor @Builder
+public class APIError {
+
+        private LocalDateTime timestamp;
+        private int status;
+        private String error;
+        private String message;
+        private String path;
+
+}
